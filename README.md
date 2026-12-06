@@ -71,6 +71,8 @@ The box codes are compiled and cross-checked from these community sites. Thanks 
 - [Jay's Brick Blog](https://jaysbrickblog.com/)
 - [Brickbank](https://brickbank.app/)
 - [brick'em](https://brickem.io/)
+- [Honest Blocks](https://honest-blocks.com/)
+- [arecenze.cz](https://www.arecenze.cz/)
 
 Each series in `series.js` names the sources it was checked against. LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this project.
 

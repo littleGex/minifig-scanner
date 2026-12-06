@@ -9,7 +9,7 @@ window.SERIES = [
     name: "Series 29",
     set: "71052",
     source: "ColleX, cross-checked with BrickNav, Minifigure Scanner and lego-scanner",
-    checked: "2026-11-15",
+    checked: "2026-12-06",
     figures: [
       { id: "s29-1",  name: "Robot T. rex",       extra: "battery brick",          codes: ["6603331", "6605257", "6605270"] },
       { id: "s29-2",  name: "Marine Biologist",   extra: "clownfish, anemone",     codes: ["6603321", "6605247", "6605260"] },
@@ -30,7 +30,7 @@ window.SERIES = [
     name: "Shrek Series",
     set: "71053",
     source: "ColleX, cross-checked with Brickbank, brick'em and Jay's Brick Blog",
-    checked: "2026-11-15",
+    checked: "2026-12-06",
     // first code = North America (Mexico), others = EU/UK (Czech Republic)
     figures: [
       { id: "sh-1",  name: "Thelonious",       extra: "microphone, cue card", codes: ["6634903", "6627608", "6634882"] },
@@ -52,7 +52,7 @@ window.SERIES = [
     name: "Series 28: Animals",
     set: "71051",
     source: "ColleX, cross-checked with lego-scanner and Minifigure Scanner",
-    checked: "2026-11-15",
+    checked: "2026-12-06",
     // first code = North America (R), others = EU/UK (S)
     figures: [
       { id: "s28-1",  name: "Peacock Costume Fan",     extra: "sunflower",            codes: ["6584394", "6584381", "6576503"] },
@@ -74,7 +74,7 @@ window.SERIES = [
     name: "Spider-Man: Across the Spider-Verse",
     set: "71050",
     source: "ColleX, cross-checked with lego-scanner, BrickNav and Minifigure Scanner",
-    checked: "2026-11-15",
+    checked: "2026-12-06",
     // 6615990-6616001 = North America; 65689(59-70), 65648(38-49) and 65689(47-58) = UK/EU runs
     figures: [
       { id: "sv-1",  name: "Miles Morales",          extra: "",                     codes: ["6568959", "6615990", "6564838", "6568947"] },
@@ -95,21 +95,21 @@ window.SERIES = [
     key: "s27",
     name: "Series 27",
     set: "71048",
-    source: "ColleX, cross-checked with BrickNav and Minifigure Scanner",
-    checked: "2026-10-20",
+    source: "ColleX, cross-checked with BrickNav, Minifigure Scanner, Honest Blocks and arecenze.cz",
+    checked: "2026-12-06",
     figures: [
-      { id: "s27-1",  name: "Hamster Costume Fan",     extra: "", codes: ["6522982", "6522994"] },
-      { id: "s27-2",  name: "Wolfpack Beastmaster",    extra: "grey wolf", codes: ["6522981", "6522993"] },
-      { id: "s27-3",  name: "Jetpack Racer",           extra: "", codes: ["6522986", "6522998"] },
-      { id: "s27-4",  name: "Astronomer Kid",          extra: "", codes: ["6522989", "6523001"] },
-      { id: "s27-5",  name: "Plush Toy Collector",     extra: "", codes: ["6522991", "6523003"] },
-      { id: "s27-6",  name: "Pterodactyl Costume Fan", extra: "", codes: ["6522988", "6523000"] },
-      { id: "s27-7",  name: "Longboarder",             extra: "longboard", codes: ["6522983", "6522995"] },
-      { id: "s27-8",  name: "Bogeyman",                extra: "", codes: ["6522992", "6523004"] },
-      { id: "s27-9",  name: "Cupid",                   extra: "wings", codes: ["6522985", "6522997"] },
-      { id: "s27-10", name: "Pirate Quartermaster",    extra: "cockatoo", codes: ["6522987", "6522999"] },
-      { id: "s27-11", name: "Cat Lover",               extra: "cat, ball of yarn", codes: ["6522990", "6523002"] },
-      { id: "s27-12", name: "Steampunk Inventor",      extra: "", codes: ["6522984", "6522996"] }
+      { id: "s27-1",  name: "Hamster Costume Fan",     extra: "", codes: ["6522982", "6522994", "6522667"] },
+      { id: "s27-2",  name: "Wolfpack Beastmaster",    extra: "grey wolf", codes: ["6522981", "6522993", "6522666"] },
+      { id: "s27-3",  name: "Jetpack Racer",           extra: "", codes: ["6522986", "6522998", "6522671"] },
+      { id: "s27-4",  name: "Astronomer Kid",          extra: "", codes: ["6522989", "6523001", "6522674"] },
+      { id: "s27-5",  name: "Plush Toy Collector",     extra: "", codes: ["6522991", "6523003", "6522676"] },
+      { id: "s27-6",  name: "Pterodactyl Costume Fan", extra: "", codes: ["6522988", "6523000", "6522673"] },
+      { id: "s27-7",  name: "Longboarder",             extra: "longboard", codes: ["6522983", "6522995", "6522668"] },
+      { id: "s27-8",  name: "Bogeyman",                extra: "", codes: ["6522992", "6523004", "6522677"] },
+      { id: "s27-9",  name: "Cupid",                   extra: "wings", codes: ["6522985", "6522997", "6522670"] },
+      { id: "s27-10", name: "Pirate Quartermaster",    extra: "cockatoo", codes: ["6522987", "6522999", "6522672"] },
+      { id: "s27-11", name: "Cat Lover",               extra: "cat, ball of yarn", codes: ["6522990", "6523002", "6522675"] },
+      { id: "s27-12", name: "Steampunk Inventor",      extra: "", codes: ["6522984", "6522996", "6522669"] }
     ]
   },
   {
@@ -117,7 +117,7 @@ window.SERIES = [
     name: "Dungeons & Dragons",
     set: "71047",
     source: "ColleX, cross-checked with Jay's Brick Blog and Minifigure Scanner (EU boxes only; some 2024 batches carry wrong codes)",
-    checked: "2026-11-15",
+    checked: "2026-12-06",
     figures: [
       { id: "dnd-1",  name: "Dwarf Barbarian",       extra: "", codes: ["6502839", "6506740"] },
       { id: "dnd-2",  name: "Gith Warlock",          extra: "", codes: ["6502842", "6506743"] },
@@ -138,7 +138,7 @@ window.SERIES = [
     name: "Series 26: Space",
     set: "71046",
     source: "ColleX, cross-checked with BrickNav, Minifigure Scanner and Jay's Brick Blog",
-    checked: "2026-11-15",
+    checked: "2026-12-06",
     // first two codes = EU/UK (Czech, S), third = North America (Mexico, R)
     figures: [
       { id: "s26-1",  name: "Spacewalking Astronaut",    extra: "", codes: ["6484696", "6484916", "6484928"] },

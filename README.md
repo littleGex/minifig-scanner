@@ -54,6 +54,15 @@ node scripts/validate.js
 
 It fails on duplicate IDs, malformed codes, or the same code assigned to two figures.
 
+To compare the list against the open data in [lego-scanner](https://github.com/le0pard/lego-scanner) (MIT), run:
+
+```
+node scripts/crosscheck.js                  # fetches its JSON from GitHub
+node scripts/crosscheck.js ../lego-scanner  # or reads a local clone
+```
+
+It reports codes the two lists give to different figures (and exits 1 if there are any), codes lego-scanner has that we don't, and lego-scanner series we don't have yet. It counts as one source: a new code still needs a second, independent source before it goes in.
+
 Only boxes from Series 25 onward carry the large Data Matrix code; the first 7 digits identify the figure. The fourth character of the second token tells the factory (`S` = Czech Republic, `R` = Mexico).
 
 ## Running locally

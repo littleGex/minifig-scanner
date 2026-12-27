@@ -16,6 +16,7 @@ Currently covers every boxed series from Series 26 onward:
 
 | Series | Set |
 |---|---|
+| Series 30 (EU codes only so far) | 71054 |
 | Shrek Series | 71053 |
 | Series 29 | 71052 |
 | Series 28: Animals | 71051 |
